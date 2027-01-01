@@ -24,23 +24,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI Data Protection, Data Loss Prevention (DLP), and Data Security Posture Management (DSPM) market is estimated at **$4.5B–$6.5B+ in 2026–2027**, growing rapidly at 20%+ CAGR as enterprises race to govern shadow AI, LLM prompts, and RAG pipelines. The sector is **moderately fragmented**, with incumbent SSE/SASE giants (Palo Alto Networks, Zscaler, Netskope) competing alongside fast-growing AI-native specialists (Cyera, Cyberhaven, Nightfall AI, Harmonic Security, Aim Security) rather than a single winner-take-all monopoly.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -59,7 +57,7 @@ The global AI Data Protection, Data Loss Prevention (DLP), and Data Security Pos
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[spaCy](https://github.com/explosion/spaCy)** [![GitHub stars](https://img.shields.io/github/stars/explosion/spaCy?style=social&color=white)](https://github.com/explosion/spaCy/stargazers)  
   Industrial-strength NLP library for building custom, high-speed Named Entity Recognition (NER) pipelines tailored to domain-specific sensitive data and PII detection.
@@ -107,7 +105,7 @@ The global AI Data Protection, Data Loss Prevention (DLP), and Data Security Pos
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -125,7 +123,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
