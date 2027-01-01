@@ -143,7 +143,9 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Data-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Data-Protection&type=date&legend=top-left)
 
 **Made for data privacy engineers, InfoSec teams, AI architects, and open-source builders.**  
 
