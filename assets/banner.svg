@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="120" r="190" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="120;150;120" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Right Side Background) -->
+  <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 760 90 Q 900 50 1080 110" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 790 180 Q 930 220 1100 170" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 750 265 Q 920 295 1090 250" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Shield & Data Protection Nodes (Right Side) -->
+  <g transform="translate(960, 175)">
+    <circle cx="0" cy="0" r="68" fill="#0F172A" fill-opacity="0.85" stroke="url(#accentLine)" stroke-width="2">
+      <animate attributeName="r" values="66;70;66" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 0 -36 L 30 -22 L 30 6 C 30 24 16 38 0 44 C -16 38 -30 24 -30 6 L -30 -22 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+    <path d="M -10 2 L -3 9 L 12 -8" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Foreground Title, Subtitle & Feature Pills (Higher Paint Order) -->
+  <g transform="translate(64, 92)">
+    <rect x="0" y="0" width="4" height="176" rx="2" fill="url(#accentLine)"/>
+    <text x="24" y="42" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome AI Data Protection
+    </text>
+    <text x="24" y="84" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1">
+      Curated SaaS Platforms &amp; Open-Source Tools for AI DLP, PII Redaction &amp; DSPM
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(24, 118)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="132" height="32" rx="16" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="66" y="21" text-anchor="middle" fill="#7DD3FC">AI DLP &amp; Proxies</text>
+
+      <rect x="146" y="0" width="142" height="32" rx="16" fill="#8B5CF6" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="217" y="21" text-anchor="middle" fill="#C4B5FD">PII / PHI Redaction</text>
+
+      <rect x="302" y="0" width="148" height="32" rx="16" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="376" y="21" text-anchor="middle" fill="#6EE7B7">AI DSPM &amp; Lineage</text>
+
+      <rect x="464" y="0" width="150" height="32" rx="16" fill="#F59E0B" fill-opacity="0.16" stroke="#FBBF24" stroke-opacity="0.5"/>
+      <text x="539" y="21" text-anchor="middle" fill="#FDE68A">Shadow AI Control</text>
+    </g>
+  </g>
+</svg>

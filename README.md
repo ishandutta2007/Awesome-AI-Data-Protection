@@ -1,3 +1,5 @@
+![Awesome AI Data Protection Banner](assets/banner.svg)
+
 # Awesome AI Data Protection
 
 ## Enterprise AI Data Loss Prevention (DLP), PII Redaction & AI DSPM Ecosystem
