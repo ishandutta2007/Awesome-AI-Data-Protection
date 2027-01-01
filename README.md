@@ -65,121 +65,49 @@ The global AI Data Protection, Data Loss Prevention (DLP), and Data Security Pos
 
 ## Open-Source GitHub Projects
 
+- **[spaCy](https://github.com/explosion/spaCy)** [![GitHub stars](https://img.shields.io/github/stars/explosion/spaCy?style=social&color=white)](https://github.com/explosion/spaCy/stargazers)  
+  Industrial-strength NLP library for building custom, high-speed Named Entity Recognition (NER) pipelines tailored to domain-specific sensitive data and PII detection.
 
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+  Fast, lightweight static scanner for detecting hardcoded API keys, tokens, and secrets in prompts, RAG documents, and git repositories.
 
-- **[Microsoft Presidio](https://github.com/data-privacy-stack/presidio)**  
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+  High-entropy credential discovery and live secret verification engine across filesystems, git history, S3 buckets, and AI data stores.
 
-  Industry-standard open-source framework for detecting, redacting, masking, and anonymizing PII and PHI across text, images, and structured data using NLP and regex recognizers.
-
-
-
-- **[AI DLP Proxy (aidlp)](https://github.com/fabriziosalmi/aidlp)**  
-
-  Outbound HTTP/HTTPS Data Loss Prevention gateway built on mitmproxy, FlashText, and Microsoft Presidio that intercepts LLM API traffic and redacts secrets and PII without breaking JSON schemas.
-
-
-
-- **[Occludra AI Security Gateway](https://github.com/occludra/gateway)**  
-
-  Self-hosted, OpenAI-compatible AI firewall and proxy providing inline PII redaction, secret leak prevention, prompt injection blocking, and SIEM audit logging.
-
-
-
-- **[Philter AI Proxy](https://github.com/philterd/philter-ai-proxy)**  
-
-  Self-hosted PII- and PHI-redacting proxy for OpenAI, Anthropic, Gemini, Bedrock, and Ollama that scrubs sensitive entities before requests leave your network.
-
-
-
-- **[HoundDog Privacy Code Scanner](https://github.com/hounddogai/hounddog)**  
-
-  Lightweight Rust-based static code scanner that maps sensitive data flows into logs, storage, third-party APIs, and shadow AI SDKs on every commit.
-
-
-
-- **[Pipelock](https://github.com)**  
-
-  Open-source AI agent egress firewall scanning mediated HTTP, MCP, and WebSocket traffic for sensitive data exfiltration, SSRF, and unauthorized tool calls.
-
-
-
-- **[AegisGate](https://github.com)**  
-
-  Drop-in open-source security gateway for LLM APIs and coding agents (Cursor, Claude Code, Codex) featuring PII redaction, output sanitization, and audit trails.
-
-
-
-- **[Tamga](https://github.com)**  
-
-  Self-hosted LLM privacy proxy that blocks, masks, or routes personal data and secrets before prompts reach external model APIs for GDPR and KVKK compliance.
-
-
-
-- **[Veilgate](https://github.com/topics/pii-protection)**  
-
-  Open-source TypeScript PII and DLP redaction firewall for LLM pipelines featuring reversible tokenization and deterministic policy checks.
-
-
-
-- **[PasteGuard](https://github.com)**  
-
-  Local-first privacy proxy for browser chat, AI APIs, and coding agents that intercepts and redacts personal information and credentials before transmission.
-
-
-
-- **[LLM Guard (Protect AI)](https://github.com)**  
-
-  Comprehensive open-source security toolkit offering modular scanners for PII anonymization, secrets detection, ban-topics enforcement, and data leakage prevention.
-
-
-
-- **[Piiano Vault](https://github.com)**  
-
-  Open-source privacy vault that isolates sensitive personal fields behind tokenized references so LLMs and RAG pipelines process tokens instead of raw PII.
-
-
-
-- **[OpenMetadata](https://github.com)**  
-
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Open-source data governance and metadata platform featuring automated spaCy-based PII classification and lineage tracking across 80+ data sources.
 
-
-
-- **[DataHub](https://github.com)**  
-
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Open-source metadata and AI governance catalog supporting automated sensitive data tagging, vector store lineage, and MCP integration.
 
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Industry-standard open-source framework for detecting, redacting, masking, and anonymizing PII and PHI across text, images, and structured data using NLP and regex recognizers.
 
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+  Open-source Python framework for adding structural, type, and sensitive-data (PII/secret) validation guardrails to LLM inputs and outputs.
 
-- **[Angry Data Scanner](https://github.com/angryscan/angryscan-app)**  
+- **[Detect Secrets (Yelp)](https://github.com/Yelp/detect-secrets)** [![GitHub stars](https://img.shields.io/github/stars/Yelp/detect-secrets?style=social&color=white)](https://github.com/Yelp/detect-secrets/stargazers)  
+  Enterprise-ready secret detection tool designed to prevent new secrets from entering codebases and AI training/RAG corpora.
 
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+  Comprehensive open-source security toolkit offering modular scanners for PII anonymization, secrets detection, ban-topics enforcement, and data leakage prevention.
+
+- **[HoundDog Privacy Code Scanner](https://github.com/hounddogai/hounddog)** [![GitHub stars](https://img.shields.io/github/stars/hounddogai/hounddog?style=social&color=white)](https://github.com/hounddogai/hounddog/stargazers)  
+  Lightweight Rust-based static code scanner that maps sensitive data flows into logs, storage, third-party APIs, and shadow AI SDKs on every commit.
+
+- **[AI DLP Proxy (aidlp)](https://github.com/fabriziosalmi/aidlp)** [![GitHub stars](https://img.shields.io/github/stars/fabriziosalmi/aidlp?style=social&color=white)](https://github.com/fabriziosalmi/aidlp/stargazers)  
+  Outbound HTTP/HTTPS Data Loss Prevention gateway built on mitmproxy, FlashText, and Microsoft Presidio that intercepts LLM API traffic and redacts secrets and PII without breaking JSON schemas.
+
+- **[Philter AI Proxy](https://github.com/philterd/philter-ai-proxy)** [![GitHub stars](https://img.shields.io/github/stars/philterd/philter-ai-proxy?style=social&color=white)](https://github.com/philterd/philter-ai-proxy/stargazers)  
+  Self-hosted PII- and PHI-redacting proxy for OpenAI, Anthropic, Gemini, Bedrock, and Ollama that scrubs sensitive entities before requests leave your network.
+
+- **[Angry Data Scanner](https://github.com/angryscan/angryscan-app)** [![GitHub stars](https://img.shields.io/github/stars/angryscan/angryscan-app?style=social&color=white)](https://github.com/angryscan/angryscan-app/stargazers)  
   Cross-platform open-source sensitive data discovery scanner identifying PII, PCI-DSS, and intellectual property across local files, S3 buckets, and databases.
 
-
-
-- **[ReDiscovery](https://github.com/redglue/ReDiscovery)**  
-
+- **[ReDiscovery](https://github.com/redglue/ReDiscovery)** [![GitHub stars](https://img.shields.io/github/stars/redglue/ReDiscovery?style=social&color=white)](https://github.com/redglue/ReDiscovery/stargazers)  
   Open-source sensitive data discovery engine combining Apache OpenNLP Named Entity Recognition, dictionaries, and regex to locate personal data across RDBMS and documents.
 
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Gitleaks](https://github.com)** for scanning prompts, RAG documents, and repositories for hardcoded API keys, tokens, and secrets.
-
-- **[TruffleHog](https://github.com)** for high-entropy credential discovery and live secret verification across filesystems and data stores.
-
-- **[Hawk-Eye](https://github.com)** for multi-source PII and secret scanning across cloud buckets, databases, and OCR images.
-
-- **[OpenDLP](https://github.com/topics/sensitive-data-security)** for centralized, agent-based and agentless sensitive data discovery across enterprise systems.
-
-- **[spaCy](https://github.com/explosion/spaCy)** for building custom, high-speed Named Entity Recognition (NER) pipelines tailored to domain-specific sensitive data.
-
-
-
-**Frameworks for building custom systems**: Combine **Microsoft Presidio** + **Gitleaks** (detection & anonymization) with **AI DLP Proxy** or **Occludra Gateway** (inline LLM traffic enforcement), **Piiano Vault** (tokenization), and **OpenMetadata** (AI/RAG data lineage) for end-to-end open-source AI data protection.
+**Frameworks for building custom systems**: Combine **Microsoft Presidio** + **Gitleaks** (detection & anonymization) with **AI DLP Proxy** or **LLM Guard** (inline LLM traffic enforcement), **Guardrails AI** (output validation), and **OpenMetadata** / **DataHub** (AI/RAG data lineage) for end-to-end open-source AI data protection.
 
 
 
