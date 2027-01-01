@@ -1,18 +1,12 @@
-# Awesome-AI-Data-Protection
+# Awesome AI Data Protection
 
-## Top AI Data Protection Ecosystem
+## Enterprise AI Data Loss Prevention (DLP), PII Redaction & AI DSPM Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Data Loss Prevention (DLP), PII/PHI Redaction, AI DSPM & Shadow AI Data Governance*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Data Loss Prevention (DLP), LLM PII/PHI Redaction, AI DSPM & Shadow AI Data Governance*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Data Protection**. These tools prevent sensitive data (PII, PHI, PCI, source code, and API secrets) from leaking into public LLMs, coding assistants, MCP servers, and RAG pipelines, while providing Data Security Posture Management (DSPM) and lineage visibility across AI training and inference datasets.
+This repository tracks leading **AI Data Protection SaaS platforms** and **open-source LLM security tools**. These solutions prevent sensitive data (PII, PHI, PCI, source code, and API secrets) from leaking into public LLMs, AI coding assistants, MCP servers, and RAG pipelines, while providing Data Security Posture Management (DSPM) and data lineage visibility across AI training and inference datasets.
 
 
 
