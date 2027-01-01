@@ -150,3 +150,9 @@ Star the repo if you find it useful!
 **Made for data privacy engineers, InfoSec teams, AI architects, and open-source builders.**  
 
 Let's make enterprise AI adoption private, compliant, and leak-free.
+
+## 💖 Support
+
+Thank you for exploring **Awesome-AI-Data-Protection**! If this resource helped you evaluate AI DLP, PII redaction, or AI DSPM tools, please **star**, **fork**, and **share** this repository with your network.
+
+☕ **[Sponsor / Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
