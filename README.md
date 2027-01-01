@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zscaler AI Data Protection](https://zscaler.com)**  
-
-  Zero-trust AI data security solution inspecting prompts, responses, and file uploads in real time to enforce DLP policies, block unsanctioned GenAI apps, and isolate browser-based AI sessions.
-
-
-
-- **[Palo Alto AI Access Security](https://paloaltonetworks.com)**  
-
-  Inline AI visibility and data protection suite that discovers shadow AI usage, assesses app risk scores, and prevents sensitive data exfiltration across enterprise LLM traffic.
-
-
-
-- **[Netskope (SkopeAI)](https://netskope.com)**  
-
-  Cloud-native SSE and AI DLP platform offering context-aware data classification, real-time prompt coaching, and granular access controls for generative AI and SaaS copilots.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs, browsers, and SaaS apps.
-
-
-
-- **[Harmonic Security](https://harmonic.security)**  
-
-  AI data protection platform leveraging small language models to understand data context, prevent sensitive corporate data leaks into GenAI tools, and guide employees toward safe AI usage.
-
-
-
-- **[Lasso Security](https://lasso.security)**  
-
-  Comprehensive GenAI security and data governance gateway protecting enterprise LLM usage, developer coding assistants, and RAG data pipelines against data leakage and policy violations.
-
-
-
-- **[WitnessAI](https://witness.ai)**  
-
-  Enterprise AI enablement and security platform providing shadow AI discovery, inline prompt/response DLP enforcement, and compliance auditing across employee AI interactions.
-
-
-
-- **[Aim Security](https://aim.security)**  
-
-  Enterprise AI governance and data protection suite securing employee GenAI adoption, internal AI agents, and RAG knowledge bases against data exposure and privacy breaches.
-
-
-
-- **[Cyberhaven](https://cyberhaven.com)**  
-
-  AI-powered Data Detection and Response (DDR) and DLP platform tracing full data lineage from source files to AI prompts to block sensitive IP exfiltration.
-
-
-
-- **[Cyera](https://cyera.io)**  
-
-  AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and secures sensitive data across cloud storage, vector databases, and AI training pipelines.
+| Product | Description | Pricing | Free Tier Limit |
+| --- | --- | --- | --- |
+| **[Zscaler AI Data Protection](https://zscaler.com)** | Zero-trust AI data security solution inspecting prompts, responses, and file uploads in real time to enforce DLP policies, block unsanctioned GenAI apps, and isolate browser-based AI sessions. | ~$6/user/mo ($72/user/yr est. bundle) | Secure AI Starter Pack (passive detect/monitor PoV) |
+| **[Palo Alto AI Access Security](https://paloaltonetworks.com)** | Inline AI visibility and data protection suite that discovers shadow AI usage, assesses app risk scores, and prevents sensitive data exfiltration across enterprise LLM traffic. | ~$5/user/mo ($60/user/yr est. list) | 30-day VM-Series trial / guided Prisma Access PoC |
+| **[Netskope (SkopeAI)](https://netskope.com)** | Cloud-native SSE and AI DLP platform offering context-aware data classification, real-time prompt coaching, and granular access controls for generative AI and SaaS copilots. | ~$15/user/mo ($180/user/yr est.) | Self-paced hands-on labs & guided enterprise PoC |
+| **[Nightfall AI](https://nightfall.ai)** | AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs, browsers, and SaaS apps. | ~$25,000/yr est. (mid-market avg) | 7-day Proof of Value (PoV) via sales |
+| **[Harmonic Security](https://harmonic.security)** | AI data protection platform leveraging small language models to understand data context, prevent sensitive corporate data leaks into GenAI tools, and guide employees toward safe AI usage. | ~$20,000/yr est. (200-user min) | Guided demo & sales-led evaluation environment |
+| **[Lasso Security](https://lasso.security)** | Comprehensive GenAI security and data governance gateway protecting enterprise LLM usage, developer coding assistants, and RAG data pipelines against data leakage and policy violations. | ~$15,000/yr est. (enterprise) | Guided demo & sales-led evaluation |
+| **[WitnessAI](https://witness.ai)** | Enterprise AI enablement and security platform providing shadow AI discovery, inline prompt/response DLP enforcement, and compliance auditing across employee AI interactions. | ~$20,000/yr est. (enterprise) | Guided demo & private cloud marketplace PoC |
+| **[Aim Security](https://aim.security)** | Enterprise AI governance and data protection suite securing employee GenAI adoption, internal AI agents, and RAG knowledge bases against data exposure and privacy breaches. | ~$25,000/yr est. (enterprise) | Customized Proof of Value (PoV) via sales |
+| **[Cyberhaven](https://cyberhaven.com)** | AI-powered Data Detection and Response (DDR) and DLP platform tracing full data lineage from source files to AI prompts to block sensitive IP exfiltration. | ~$30,000/yr est. (mid-market avg) | Short-term Proof of Value (PoV) via sales |
+| **[Cyera](https://cyera.io)** | AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and secures sensitive data across cloud storage, vector databases, and AI training pipelines. | ~$35,000/yr est. (enterprise DSPM) | Guided enterprise demo & PoV via sales |
 
 
 
